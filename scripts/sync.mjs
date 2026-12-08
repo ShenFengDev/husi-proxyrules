@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { inflateSync } from 'node:zlib';
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { config, root, save, jsonText, fetchBytes, fetchGithubJson, checkSrs } from './common.mjs';
@@ -22,6 +23,8 @@ const files = await Promise.all(config.rules.map(async ({ file }) => {
     }
   }
   const srsVersion = checkSrs(body, file);
+  const decompressed = inflateSync(body.subarray(4), { maxOutputLength: 64 * 1024 * 1024 });
+  if (!decompressed.length) throw new Error(`${file}: empty compressed rule body`);
   const sha256 = createHash('sha256').update(body).digest('hex');
   console.log(`${file}: ${body.length} bytes; SRS v${srsVersion}; ${sha256}`);
   return { file, body, bytes: body.length, srsVersion, sha256, source };
