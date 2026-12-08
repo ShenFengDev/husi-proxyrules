@@ -1,0 +1,118 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "name": "流量探测",
+      "action": "sniff",
+      "userOrder": 1,
+      "enabled": true
+    },
+    {
+      "name": "DNS 劫持",
+      "action": "hijack-dns",
+      "protocol": [
+        "dns"
+      ],
+      "userOrder": 2,
+      "enabled": true
+    },
+    {
+      "name": "广告与追踪域名拦截",
+      "action": "reject",
+      "domains": "set+dns:reject_domain",
+      "userOrder": 3,
+      "enabled": true
+    },
+    {
+      "name": "广告与追踪 IP 拦截",
+      "action": "reject",
+      "ip": "set-dns:reject_ip",
+      "userOrder": 4,
+      "enabled": true
+    },
+    {
+      "name": "局域网域名直连",
+      "action": "route",
+      "domains": "set+dns:private_domain",
+      "outbound": -1,
+      "userOrder": 5,
+      "enabled": true
+    },
+    {
+      "name": "私有与保留 IP 直连",
+      "action": "route",
+      "ip": "set-dns:private_ip",
+      "outbound": -1,
+      "userOrder": 6,
+      "enabled": true
+    },
+    {
+      "name": "非大陆域名代理",
+      "action": "route",
+      "domains": "set+dns:no_cn_domain",
+      "outbound": 0,
+      "userOrder": 7,
+      "enabled": true
+    },
+    {
+      "name": "大陆域名与 CDN 直连",
+      "action": "route",
+      "domains": "set+dns:direct_domain",
+      "outbound": -1,
+      "userOrder": 8,
+      "enabled": true
+    },
+    {
+      "name": "大陆 IP 直连",
+      "action": "route",
+      "ip": "set-dns:direct_ip",
+      "outbound": -1,
+      "userOrder": 9,
+      "enabled": true
+    },
+    {
+      "name": "其余流量代理（兜底）",
+      "action": "route",
+      "outbound": 0,
+      "userOrder": 10,
+      "enabled": true
+    }
+  ],
+  "assets": [
+    {
+      "name": "reject_domain.srs",
+      "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_domain.srs",
+      "autoUpdateDelay": 1440
+    },
+    {
+      "name": "reject_ip.srs",
+      "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_ip.srs",
+      "autoUpdateDelay": 1440
+    },
+    {
+      "name": "private_domain.srs",
+      "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_domain.srs",
+      "autoUpdateDelay": 1440
+    },
+    {
+      "name": "private_ip.srs",
+      "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_ip.srs",
+      "autoUpdateDelay": 1440
+    },
+    {
+      "name": "no_cn_domain.srs",
+      "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/no_cn_domain.srs",
+      "autoUpdateDelay": 1440
+    },
+    {
+      "name": "direct_domain.srs",
+      "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_domain.srs",
+      "autoUpdateDelay": 1440
+    },
+    {
+      "name": "direct_ip.srs",
+      "url": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_ip.srs",
+      "autoUpdateDelay": 1440
+    }
+  ]
+}

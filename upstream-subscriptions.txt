@@ -1,0 +1,7 @@
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_domain.srs
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_ip.srs
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_domain.srs
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_ip.srs
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/no_cn_domain.srs
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_domain.srs
+https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_ip.srs

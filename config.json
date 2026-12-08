@@ -1,0 +1,17 @@
+{
+  "repository": "ShenFengDev/husi-proxyrules",
+  "branch": "main",
+  "upstream": "EastonSun/ProxyRules",
+  "upstreamBranch": "release",
+  "husiVersion": "v2.4.6",
+  "autoUpdateMinutes": 1440,
+  "rules": [
+    { "file": "reject_domain.srs", "name": "广告与追踪域名拦截", "field": "domains", "action": "reject" },
+    { "file": "reject_ip.srs", "name": "广告与追踪 IP 拦截", "field": "ip", "action": "reject" },
+    { "file": "private_domain.srs", "name": "局域网域名直连", "field": "domains", "action": "route", "outbound": -1 },
+    { "file": "private_ip.srs", "name": "私有与保留 IP 直连", "field": "ip", "action": "route", "outbound": -1 },
+    { "file": "no_cn_domain.srs", "name": "非大陆域名代理", "field": "domains", "action": "route", "outbound": 0 },
+    { "file": "direct_domain.srs", "name": "大陆域名与 CDN 直连", "field": "domains", "action": "route", "outbound": -1 },
+    { "file": "direct_ip.srs", "name": "大陆 IP 直连", "field": "ip", "action": "route", "outbound": -1 }
+  ]
+}

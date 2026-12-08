@@ -1,0 +1,7 @@
+https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/reject_domain.srs
+https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/reject_ip.srs
+https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/private_domain.srs
+https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/private_ip.srs
+https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/no_cn_domain.srs
+https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/direct_domain.srs
+https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/direct_ip.srs

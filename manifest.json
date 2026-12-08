@@ -1,0 +1,68 @@
+{
+  "repository": "ShenFengDev/husi-proxyrules",
+  "husi": "v2.4.6",
+  "preset": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/husi/husi_backup_proxyrules.json",
+  "resources": [
+    {
+      "name": "reject_domain.srs",
+      "url": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/reject_domain.srs",
+      "upstream": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_domain.srs",
+      "field": "domains",
+      "expression": "set+dns:reject_domain",
+      "action": "reject"
+    },
+    {
+      "name": "reject_ip.srs",
+      "url": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/reject_ip.srs",
+      "upstream": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/reject_ip.srs",
+      "field": "ip",
+      "expression": "set-dns:reject_ip",
+      "action": "reject"
+    },
+    {
+      "name": "private_domain.srs",
+      "url": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/private_domain.srs",
+      "upstream": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_domain.srs",
+      "field": "domains",
+      "expression": "set+dns:private_domain",
+      "action": "route",
+      "outbound": -1
+    },
+    {
+      "name": "private_ip.srs",
+      "url": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/private_ip.srs",
+      "upstream": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/private_ip.srs",
+      "field": "ip",
+      "expression": "set-dns:private_ip",
+      "action": "route",
+      "outbound": -1
+    },
+    {
+      "name": "no_cn_domain.srs",
+      "url": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/no_cn_domain.srs",
+      "upstream": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/no_cn_domain.srs",
+      "field": "domains",
+      "expression": "set+dns:no_cn_domain",
+      "action": "route",
+      "outbound": 0
+    },
+    {
+      "name": "direct_domain.srs",
+      "url": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/direct_domain.srs",
+      "upstream": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_domain.srs",
+      "field": "domains",
+      "expression": "set+dns:direct_domain",
+      "action": "route",
+      "outbound": -1
+    },
+    {
+      "name": "direct_ip.srs",
+      "url": "https://raw.githubusercontent.com/ShenFengDev/husi-proxyrules/main/sing-box/direct_ip.srs",
+      "upstream": "https://raw.githubusercontent.com/EastonSun/ProxyRules/release/sing-box/direct_ip.srs",
+      "field": "ip",
+      "expression": "set-dns:direct_ip",
+      "action": "route",
+      "outbound": -1
+    }
+  ]
+}
