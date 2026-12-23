@@ -1,57 +1,57 @@
 {
   "upstream": "https://github.com/EastonSun/ProxyRules",
   "upstreamBranch": "release",
-  "upstreamCommit": "d2698bb9da7c5c36304509116748034185f18902",
-  "syncedAt": "2026-12-22T07:38:51.997Z",
+  "upstreamCommit": "9a6f08af0d34ed61876477cf99f5396d643cc1c1",
+  "syncedAt": "2026-12-23T07:25:19.016Z",
   "files": [
     {
       "file": "reject_domain.srs",
       "bytes": 359273,
       "srsVersion": 2,
       "sha256": "d88377dfbfac85143593adf53b89029df90624d011551d8ed94cbea61ad515e3",
-      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/d2698bb9da7c5c36304509116748034185f18902/sing-box/reject_domain.srs"
+      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/9a6f08af0d34ed61876477cf99f5396d643cc1c1/sing-box/reject_domain.srs"
     },
     {
       "file": "reject_ip.srs",
       "bytes": 351,
       "srsVersion": 2,
       "sha256": "f41f5ff69ba550053032b5a96e23395d4ddb74b990c28598c70b3057dcd41a73",
-      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/d2698bb9da7c5c36304509116748034185f18902/sing-box/reject_ip.srs"
+      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/9a6f08af0d34ed61876477cf99f5396d643cc1c1/sing-box/reject_ip.srs"
     },
     {
       "file": "private_domain.srs",
       "bytes": 692,
       "srsVersion": 2,
       "sha256": "34c97738b5f203c5ca9f8ed2a2702fe5d9b57b32a897db2b8a2d3548d4a45746",
-      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/d2698bb9da7c5c36304509116748034185f18902/sing-box/private_domain.srs"
+      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/9a6f08af0d34ed61876477cf99f5396d643cc1c1/sing-box/private_domain.srs"
     },
     {
       "file": "private_ip.srs",
       "bytes": 196,
       "srsVersion": 2,
       "sha256": "e3267aa79d519810b9286ec7d502e50cc570f1743c1c48456538467f6be8558d",
-      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/d2698bb9da7c5c36304509116748034185f18902/sing-box/private_ip.srs"
+      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/9a6f08af0d34ed61876477cf99f5396d643cc1c1/sing-box/private_ip.srs"
     },
     {
       "file": "no_cn_domain.srs",
       "bytes": 170062,
       "srsVersion": 2,
       "sha256": "874258ba7730b6d6d210ac96342e98c365fe98107acdd53bb4442d98fcce768a",
-      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/d2698bb9da7c5c36304509116748034185f18902/sing-box/no_cn_domain.srs"
+      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/9a6f08af0d34ed61876477cf99f5396d643cc1c1/sing-box/no_cn_domain.srs"
     },
     {
       "file": "direct_domain.srs",
-      "bytes": 450960,
+      "bytes": 451007,
       "srsVersion": 2,
-      "sha256": "0f36fad95cc3640f292886b43a9ed0a63eedcef88b0a658dd262d2a223dab82d",
-      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/d2698bb9da7c5c36304509116748034185f18902/sing-box/direct_domain.srs"
+      "sha256": "79832054bd7a1b9ef86da4c84147fb75d607d33cf01431a60ef64f3370b97893",
+      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/9a6f08af0d34ed61876477cf99f5396d643cc1c1/sing-box/direct_domain.srs"
     },
     {
       "file": "direct_ip.srs",
-      "bytes": 20073,
+      "bytes": 20081,
       "srsVersion": 2,
-      "sha256": "c48413af322bcaf415fe69f703dcfac0572f49fe820eb97a31bb6efd39e742ff",
-      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/d2698bb9da7c5c36304509116748034185f18902/sing-box/direct_ip.srs"
+      "sha256": "5b7a5ceca086a8e7ab300216494b09006e7ba883fc9640f5efce01bf234cde5c",
+      "source": "https://raw.githubusercontent.com/EastonSun/ProxyRules/9a6f08af0d34ed61876477cf99f5396d643cc1c1/sing-box/direct_ip.srs"
     }
   ]
 }
